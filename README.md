@@ -7,15 +7,15 @@
 | | ФИО | GitHub | Figma (имя в профиле) |
 |---|---|---|---|
 | Номер команды | | | |
-| Студент 1 | | | |
-| Студент 2 | | | |
+| Студент 1 |Стрелковский Ярослав Б |demasterwwq-ctrl |Ярослав |
+| Студент 2 |Касенов Ахат |kasenahat8-byte |ahatkasen |
 
 ## Файл Figma команды
 
 Ссылка на файл (доступ «Anyone with the link → can view»):
 
 ```
-вставьте ссылку сюда
+https://www.figma.com/design/UUgsszThfGjlqADZ16wzGF/Design-file-%C2%ABp31-%C2%B7-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-5%C2%BB?node-id=0-1&t=DUqZIDZxNnQyGLNI-1
 ```
 
 ## Условие

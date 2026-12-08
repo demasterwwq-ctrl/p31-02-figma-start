@@ -2,7 +2,7 @@
 
 Практика РО 3.1 · Ис-25-27б · 07.12
 
-## Команда
+## Команда 5  нефоры 
 
 | | ФИО | GitHub | Figma (имя в профиле) |
 |---|---|---|---|
@@ -17,7 +17,7 @@
 ```
 https://www.figma.com/design/UUgsszThfGjlqADZ16wzGF/Design-file-%C2%ABp31-%C2%B7-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-5%C2%BB?node-id=0-1&t=DUqZIDZxNnQyGLNI-1
 ```
-
+https://www.figma.com/design/YZUJ0sfukCPXBsJPmyaubi/Untitled?node-id=0-1&t=yOjgthKmDLclG1Zz-1
 ## Условие
 
 Всю практику команда работает в **одном общем файле Figma**. В этом задании нужно его подготовить и показать, что оба участника могут его редактировать.

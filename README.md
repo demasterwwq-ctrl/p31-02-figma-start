@@ -14,10 +14,11 @@
 
 Ссылка на файл (доступ «Anyone with the link → can view»):
 
-```
+```https://www.figma.com/design/YZUJ0sfukCPXBsJPmyaubi/Untitled?node-id=0-1&t=yOjgthKmDLclG1Zz-1
+<img width="392" height="760" alt="Профиль Ярослав" src="https://github.com/user-attachments/assets/72e6a875-753c-4fc1-9c1c-1f60bb84bf47" />
+
 https://www.figma.com/design/UUgsszThfGjlqADZ16wzGF/Design-file-%C2%ABp31-%C2%B7-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-5%C2%BB?node-id=0-1&t=DUqZIDZxNnQyGLNI-1
 ```
-https://www.figma.com/design/YZUJ0sfukCPXBsJPmyaubi/Untitled?node-id=0-1&t=yOjgthKmDLclG1Zz-1
 ## Условие
 
 Всю практику команда работает в **одном общем файле Figma**. В этом задании нужно его подготовить и показать, что оба участника могут его редактировать.
